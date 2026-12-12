@@ -34,7 +34,7 @@
     <p>We ("we", "our", or "the developer") are committed to protecting your privacy. This Privacy Policy explains how each of the apps listed above handles information when you use it on your Android device.</p>
 
     <h2>Information Collection</h2>
-    <p><strong>We do not collect or sell the content you create in the apps.</strong> The content you create is processed and stored locally on your device. The third-party services described below (advertising, purchases, and optional book-information lookups) may process limited technical data.</p>
+    <p><strong>We do not collect or sell the content you create in the apps.</strong> The content you create is processed and stored locally on your device. The third-party services described below (advertising, purchases, optional book-information lookups, and content reports you choose to submit) may process limited technical data.</p>
 
     <h3>Device Info</h3>
     <p>Reads device hardware and software information <strong>solely for display purposes on your device</strong>. This includes:</p>
@@ -57,13 +57,14 @@
     </ul>
 
     <h3>Lineate</h3>
-    <p>Processes the photo you choose entirely on the device to generate line art, and saves your artworks to the app's private storage. Nothing is uploaded. The following data may be stored locally:</p>
+    <p>Processes the photo you choose entirely on the device to generate line art, and saves your artworks to the app's private storage. Nothing is uploaded unless you choose to submit a content report. The following data may be stored locally:</p>
     <ul>
         <li>Photos you pick from the camera or gallery, used only as input to the on-device line-art model</li>
         <li>Generated line-art images and your coloured / traced artworks</li>
         <li>Screenshots and screen recordings you choose to save or export</li>
         <li>App preferences such as Pro purchase status and daily free-usage count</li>
     </ul>
+    <p>If you voluntarily report an AI-generated result, the following is sent to the developer over HTTPS: the selected reason, your optional description, the app version, and a random local identifier used only for rate limiting. Photos, line art and artworks are <strong>not</strong> included. Reports are used solely to review the reported content and improve filtering.</p>
 
     <h3>Innermost</h3>
     <p>Stores your book pages, highlights and thoughts <strong>on your device</strong> in the app's private storage. Your book content is not uploaded to us. The following data may be stored locally:</p>
@@ -109,7 +110,7 @@
         <li><strong>Camera:</strong> Used to take a photo for line art and for the AR tracing overlay. Camera frames are processed in real time on the device and are never uploaded.</li>
         <li><strong>Microphone:</strong> Used only to record audio while you record a video of your drawing. It is used solely for that recording and is not analysed or transmitted.</li>
         <li><strong>Photos / Media / Storage:</strong> Used to pick a photo to trace and to save your line art, artworks, screenshots and recordings to your gallery. On Android 10+ this is done through the system MediaStore without broad storage access.</li>
-        <li><strong>Internet / Network state:</strong> Declared so the app can show ads via Google AdMob, process in-app purchases through Google Play, and open this privacy-policy page in your browser. Your photos and artworks are never uploaded.</li>
+        <li><strong>Internet / Network state:</strong> Declared so the app can show ads via Google AdMob, process in-app purchases through Google Play, open this privacy-policy page in your browser, and submit a content report when you choose to do so. Your photos and artworks are never uploaded.</li>
     </ul>
 
     <h3>Innermost</h3>
@@ -143,7 +144,7 @@
 
     <h2>Third-party Services</h2>
     <p><strong>Unseen</strong> integrates <strong>Google ARCore</strong> for device pose tracking used by the AR feature. ARCore is loaded on demand by Google Play Services. See <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</p>
-    <p><strong>Lineate</strong> integrates the <strong>Google Mobile Ads (AdMob)</strong> SDK for advertising and uses <strong>Google Play Billing</strong> for in-app purchases. See <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>. Line-art generation runs fully on the device and contacts no server.</p>
+    <p><strong>Lineate</strong> integrates the <strong>Google Mobile Ads (AdMob)</strong> SDK for advertising and uses <strong>Google Play Billing</strong> for in-app purchases. See <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>. Line-art generation runs fully on the device. The only server contact the app makes is a content report you choose to submit, delivered to the developer via a Google Apps Script endpoint over HTTPS.</p>
     <p><strong>Innermost</strong> integrates the <strong>Google Mobile Ads (AdMob)</strong> SDK for advertising and uses <strong>Google Play Billing</strong> for Pro purchases. When you scan or enter an ISBN and request a book lookup, that ISBN is sent to <strong>Google Books</strong>, <strong>Open Library</strong> or <strong>Douban Books</strong> to return book details and a cover image. The returned cover may be loaded from the provider's image server. No book pages, highlights or notes are included in these requests.</p>
     <p><strong>Kau Cim</strong> integrates the <strong>Google Mobile Ads (AdMob)</strong> SDK for advertising and uses <strong>Google Play Billing</strong> for Pro purchases. The fortune-stick poems and readings are bundled with the app and generated on the device; no server is contacted to produce them. Share cards are exported only when you choose to share them through the OS share sheet.</p>
     <p>Beyond the services listed above, the apps contain no analytics SDK, no crash reporter and no social login.</p>
